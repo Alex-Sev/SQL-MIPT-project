@@ -20,7 +20,7 @@ DROP TABLE IF EXISTS players CASCADE;
 CREATE TABLE players (
     uuid UUID PRIMARY KEY,
     nickname VARCHAR(16) NOT NULL UNIQUE,
-    first_entry_time TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    first_entry_time TIMESTAMP WITH TIME ZONE NOT NULL,
     sub_type subscription_type NOT NULL,
     exp_time TIMESTAMP WITH TIME ZONE,
     team VARCHAR(32)
